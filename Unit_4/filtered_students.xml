@@ -1,0 +1,58 @@
+<?xml version='1.0' encoding='utf-8'?>
+<report threshold="60">
+  <summary>
+    <branch name="CSE" count="4" mean="76.75" min="48" max="92" />
+    <branch name="ECE" count="3" mean="66.33" min="58" max="74" />
+    <branch name="ME" count="4" mean="73.5" min="55" max="95" />
+  </summary>
+  <students>
+    <student id="S01">
+      <name>Aarav Sharma</name>
+      <branch>CSE</branch>
+      <score>88</score>
+      <status>Active</status>
+    </student>
+    <student id="S02">
+      <name>Diya Patel</name>
+      <branch>ECE</branch>
+      <score>74</score>
+      <status>Active</status>
+    </student>
+    <student id="S04">
+      <name>Ananya Singh</name>
+      <branch>CSE</branch>
+      <score>92</score>
+      <status>Active</status>
+    </student>
+    <student id="S05">
+      <name>Kabir Das</name>
+      <branch>ECE</branch>
+      <score>67</score>
+      <status>Inactive</status>
+    </student>
+    <student id="S06">
+      <name>Ishita Roy</name>
+      <branch>ME</branch>
+      <score>81</score>
+      <status>Active</status>
+    </student>
+    <student id="S09">
+      <name>Arjun Malhotra</name>
+      <branch>ME</branch>
+      <score>63</score>
+      <status>Active</status>
+    </student>
+    <student id="S10">
+      <name>Sara Thomas</name>
+      <branch>CSE</branch>
+      <score>79</score>
+      <status>Active</status>
+    </student>
+    <student id="S12">
+      <name>Pooja Kulkarni</name>
+      <branch>ME</branch>
+      <score>95</score>
+      <status>Active</status>
+    </student>
+  </students>
+</report>

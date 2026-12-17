@@ -1,0 +1,24 @@
+2026-12-17 09:00:01 INFO Server started successfully
+2026-12-17 09:00:05 INFO Database connection established
+2026-12-17 09:02:11 INFO User login successful for admin
+2026-12-17 09:05:42 WARNING High memory usage detected on server
+2026-12-17 09:07:13 INFO User requested dashboard page
+2026-12-17 09:10:27 ERROR Database connection timeout
+2026-12-17 09:10:30 INFO Retrying database connection
+2026-12-17 09:10:34 INFO Database connection established
+2026-12-17 09:15:02 WARNING Disk space running low on server
+2026-12-17 09:18:45 INFO User login successful for student
+2026-12-17 09:21:09 ERROR File not found while loading user profile
+2026-12-17 09:25:33 INFO Backup process started
+2026-12-17 09:31:50 INFO Backup process completed successfully
+2026-12-17 09:40:12 WARNING Multiple failed login attempts by user guest
+2026-12-17 09:41:00 ERROR User account locked after failed login
+2026-12-17 09:45:26 INFO Cache cleared by admin
+2026-12-17 09:52:18 WARNING CPU usage above threshold on server
+2026-12-17 10:00:00 INFO Scheduled health check passed
+2026-12-17 10:04:37 ERROR Payment service connection refused
+2026-12-17 10:05:01 INFO Payment service connection restored
+2026-12-17 10:12:44 INFO User logout for admin
+2026-12-17 10:20:15 WARNING Slow response from database server
+2026-12-17 10:28:39 ERROR Unable to send email to user
+2026-12-17 10:30:00 INFO Server health report generated

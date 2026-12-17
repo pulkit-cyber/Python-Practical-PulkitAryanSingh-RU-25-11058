@@ -1,0 +1,81 @@
+{
+    "threshold": 60,
+    "summary_by_branch": {
+        "CSE": {
+            "count": 4,
+            "mean": 76.75,
+            "min": 48,
+            "max": 92
+        },
+        "ECE": {
+            "count": 3,
+            "mean": 66.33,
+            "min": 58,
+            "max": 74
+        },
+        "ME": {
+            "count": 4,
+            "mean": 73.5,
+            "min": 55,
+            "max": 95
+        }
+    },
+    "students": [
+        {
+            "ID": "S01",
+            "Name": "Aarav Sharma",
+            "Branch": "CSE",
+            "Score": 88,
+            "Status": "Active"
+        },
+        {
+            "ID": "S02",
+            "Name": "Diya Patel",
+            "Branch": "ECE",
+            "Score": 74,
+            "Status": "Active"
+        },
+        {
+            "ID": "S04",
+            "Name": "Ananya Singh",
+            "Branch": "CSE",
+            "Score": 92,
+            "Status": "Active"
+        },
+        {
+            "ID": "S05",
+            "Name": "Kabir Das",
+            "Branch": "ECE",
+            "Score": 67,
+            "Status": "Inactive"
+        },
+        {
+            "ID": "S06",
+            "Name": "Ishita Roy",
+            "Branch": "ME",
+            "Score": 81,
+            "Status": "Active"
+        },
+        {
+            "ID": "S09",
+            "Name": "Arjun Malhotra",
+            "Branch": "ME",
+            "Score": 63,
+            "Status": "Active"
+        },
+        {
+            "ID": "S10",
+            "Name": "Sara Thomas",
+            "Branch": "CSE",
+            "Score": 79,
+            "Status": "Active"
+        },
+        {
+            "ID": "S12",
+            "Name": "Pooja Kulkarni",
+            "Branch": "ME",
+            "Score": 95,
+            "Status": "Active"
+        }
+    ]
+}
